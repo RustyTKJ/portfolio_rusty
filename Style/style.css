@@ -1,0 +1,20 @@
+.Jumbotron{
+padding-top: 6rem;
+background-color: RGB(179, 36, 36, 1)
+}
+
+.project{
+background-color:RGB(179, 36, 36, 1)
+} 
+
+.project h1{
+    color: white;
+}
+
+.Jumbotron h1{
+    color: white
+}
+
+.Jumbotron p{
+color: white
+}
